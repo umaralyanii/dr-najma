@@ -123,3 +123,9 @@ a{color:var(--teal)} .wrap{max-width:1240px;margin:auto;padding:0 22px}
 .sym span{display:block;font-size:28px;color:var(--pink);margin-bottom:8px}
 .alert{background:#fdeef0;border-radius:10px;padding:14px 18px;font-family:Arial,sans-serif;margin-top:16px}
 @media(max-width:900px){.mnav{display:none}.hero .wrap,.grid2,.why,.three{grid-template-columns:1fr}.hero h1{font-size:36px}.hero-img img{height:320px}.svc-grid{grid-template-columns:repeat(2,1fr)}.clinics,.blog-row{grid-template-columns:1fr}.sym-grid{grid-template-columns:repeat(2,1fr)}.mfoot .cols{grid-template-columns:1fr}.mlogo img{height:44px}}
+.clinic .in{display:grid;grid-template-columns:1fr 1.1fr;gap:12px;align-items:center}
+.clinic .in img{height:92px;border-radius:8px}
+.rev{display:flex;gap:6px;align-items:flex-start}
+.rev i{flex:0 0 20px;height:20px;border-radius:50%;background:var(--pink);color:#fff;font-style:normal;font-weight:900;text-align:center;line-height:20px;font-size:11px}
+.why-art{font-size:150px;color:#e8b7c0;text-align:center;line-height:1}
+.svc span{color:var(--teal)}
