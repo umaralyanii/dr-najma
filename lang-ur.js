@@ -87,7 +87,7 @@
   }
 
   function buildToggle() {
-    if (document.querySelector('.lang-toggle')) return;
+    if (document.querySelector('.lang-toggle') || document.getElementById('langToggle')) return;
     var wrap = document.createElement('div');
     wrap.className = 'lang-toggle';
     wrap.setAttribute('role', 'group');
