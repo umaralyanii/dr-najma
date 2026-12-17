@@ -99,6 +99,11 @@ h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:700;letter-spacin
 .badge{display:inline-block;background:#d9788d;color:#fff;font-size:13.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;padding:6px 18px;border-radius:999px;margin-bottom:12px}
 .hero h1{font-size:43px;line-height:1.12;margin-bottom:14px}
 .hero-sub{font-family:var(--serif);font-weight:700;color:var(--ink);font-size:19px;margin-bottom:12px}
+.cred-name{font-family:var(--serif);font-size:22px;font-weight:700;color:#0b4f4a;margin:4px 0 10px}
+.cred-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}
+.cred-chip{display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid #cfe3de;border-left:3px solid #e58aa5;color:#0b4f4a;font-size:13.5px;font-weight:600;padding:7px 13px;border-radius:999px;box-shadow:0 2px 8px rgba(11,79,74,.07)}
+.cred-chip b{color:#c45c82}
+@media(max-width:640px){.cred-name{font-size:19px}.cred-chip{font-size:12.5px;padding:6px 11px}}
 .hero-text{font-size:15.5px;color:#2f3f3f;max-width:470px;margin-bottom:26px}
 .hero-btns{display:flex;gap:16px;flex-wrap:wrap}
 
@@ -639,7 +644,13 @@ table.care td:first-child{font-weight:700;color:var(--ink);white-space:nowrap}
   <div class="container hero-inner"><div class="hero-content">
     <span class="badge">Women's Healthcare in Layyah</span>
     <h1>Trusted Female <span class="pink">Gynecologist in Layyah</span> for Every Stage of a Woman’s Life</h1>
-    <p class="hero-sub">Dr. Najma Batool — MBBS (King Edward Medical College), FCPS Gynae–Obs | Senior Consultant Gynaecologist, DHQ Layyah | 16 Years of Experience</p>
+    <p class="cred-name">Dr. Najma Batool</p>
+    <div class="cred-chips">
+      <span class="cred-chip"><b>MBBS</b> King Edward Medical College</span>
+      <span class="cred-chip"><b>FCPS</b> Gynae–Obs</span>
+      <span class="cred-chip">Senior Consultant Gynaecologist, <b>DHQ Layyah</b></span>
+      <span class="cred-chip"><b>16 Years</b> of Experience</span>
+    </div>
     <p class="hero-text">Caring, private and evidence-based treatment from Dr. Najma Batool, an experienced lady gynae doctor in Layyah. From your first pregnancy scan to PCOS, infertility and menopause, we listen first and treat with respect.</p>
     <div class="hero-btns">
       <a href="tel:+923332183131" class="btn btn-teal"><svg class="ico"><use href="#i-calendar"/></svg> Book an Appointment <svg class="ico-sm"><use href="#i-arrow"/></svg></a>
