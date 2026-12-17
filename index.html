@@ -1078,7 +1078,7 @@ table.care td:first-child{font-weight:700;color:var(--ink);white-space:nowrap}
       <h3>Our Patient Reviews</h3>
       <p class="rev-sub">Trusted by Women in Layyah</p>
       <div class="rev-grid" id="revGrid"></div>
-      <div class="rev-acc"><h3>All Patient Reviews</h3><div id="revAcc"></div></div>
+      
     </div>
   
 <div class="faq">
@@ -1207,8 +1207,7 @@ document.getElementById('revGrid').innerHTML = reviews.map((tx, i) => `
     <span class="av"><img src="${portraits[i % portraits.length]}" alt="Patient review photo" style="${i>=portraits.length?'transform:scaleX(-1)':''}"></span>
     <div><div class="stars">${star.repeat(5)}</div><p>"${tx}"</p></div>
   </div>`).join('');
-document.getElementById('revAcc').innerHTML = reviews.map((tx, i) => `
-  <details><summary><img src="${portraits[i % portraits.length]}" alt="Patient review photo" style="${i>=portraits.length?'transform:scaleX(-1)':''}"><span class="stars">★★★★★</span> "${tx}"</summary><p>5-star patient review for Dr. Najma Batool, Gynecologist in Layyah — City Clinic and Ali Clinic.</p></details>`).join('');
+
 </script>
 </body>
 </html>
