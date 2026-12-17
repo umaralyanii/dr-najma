@@ -406,6 +406,17 @@ table.care td:first-child{font-weight:700;color:var(--ink);white-space:nowrap}
 .rev-acc details p{padding:0 0 16px 58px;color:#3d4848;line-height:1.65}
 @media(max-width:900px){.svc-grid{grid-template-columns:repeat(3,1fr)}.why-list,.two-col .check-list,.areas-box .check-list{grid-template-columns:1fr 1fr}.rev-grid{grid-template-columns:repeat(2,1fr)}.book-btns{flex-wrap:wrap;justify-content:center}.about{grid-template-columns:1fr}}
 @media(max-width:600px){.svc-grid,.blog-grid,.why-list,.two-col .check-list,.areas-box .check-list{grid-template-columns:1fr}.rev-grid{grid-template-columns:1fr 1fr}}
+
+/* unified palette + boxed sections */
+body{background:#fdfbf8!important}
+section.content-sec,section.about-services,section.why-clinics,section.conditions,section.bfr{background:#fdfbf8!important;padding:28px 0!important}
+section.content-sec>.container,section.about-services>.container,section.why-clinics>.container,section.conditions>.container,section.bfr>.container{background:#fff;border:1px solid #e7e2df;border-radius:22px;box-shadow:0 8px 28px rgba(15,74,74,.08);padding:38px 40px;transition:.25s}
+section.content-sec>.container:hover,section.about-services>.container:hover,section.why-clinics>.container:hover,section.conditions>.container:hover,section.bfr>.container:hover{box-shadow:0 14px 36px rgba(15,74,74,.14);transform:translateY(-2px)}
+section.alt,section.mint{background:#fdfbf8!important}
+.areas-box,.reviews,.faq{background:#fff!important;border:1px solid #e7e2df;border-radius:22px;box-shadow:0 8px 28px rgba(15,74,74,.08)}
+.book-wrap,.final-cta{background:linear-gradient(135deg,#0f4a4a,#1b6360)!important}
+.site-footer,footer{background:#0f4a4a!important}
+@media(max-width:760px){section.content-sec>.container,section.about-services>.container,section.why-clinics>.container,section.conditions>.container,section.bfr>.container{padding:26px 20px;border-radius:16px}}
 </style>
 <script type="application/ld+json">
 {
