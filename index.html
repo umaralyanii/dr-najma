@@ -321,7 +321,7 @@ h1,h2,h3{font-family:var(--serif);color:var(--ink);font-weight:700;letter-spacin
 .eyebrow{display:inline-block;background:var(--pink-soft);color:#c75a72;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;padding:5px 14px;border-radius:999px;margin-bottom:12px}
 .prose p{font-size:15px;line-height:1.75;color:#3d4848;margin-bottom:14px}
 .prose p:last-child{margin-bottom:0}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}.stacked-col{display:grid;grid-template-columns:1fr;gap:8px}.stacked-col .prose{max-width:100%}
 .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
 .card-grid.two{grid-template-columns:repeat(2,1fr)}
 .card-grid.four{grid-template-columns:repeat(4,1fr)}
@@ -672,7 +672,7 @@ table.care td:first-child{font-weight:700;color:var(--ink);white-space:nowrap}
 
 <!-- ============ INTRO CONTENT ============ -->
 <section class="content-sec">
-  <div class="container two-col">
+  <div class="container stacked-col">
     <div class="prose">
       <span class="eyebrow">Gynecologist in Layyah</span>
       <h2>Your Gynecologist in Layyah, <span class="pink">Close to Home</span></h2>
