@@ -120,3 +120,6 @@
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', init);
   else init();
 })();
+
+/* Mobile: keep EN/Urdu toggle clear of the nav (Home link) */
+(function(){var s=document.createElement('style');s.textContent='@media (max-width:820px){#langToggle{top:auto !important;bottom:12px !important;right:12px !important;left:auto !important;transform:scale(.82);transform-origin:bottom right}#langToggle button{padding:7px 13px !important;font-size:15px !important}}';(document.head||document.documentElement).appendChild(s);})();
