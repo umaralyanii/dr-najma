@@ -1,0 +1,58 @@
+# Dr. Najma Batool – Gynecologist in Layyah
+
+> Dr. Najma Batool is a female gynecologist in Layyah, Pakistan (MBBS King Edward Medical College, FCPS Gynae-Obs, Senior Consultant Gynaecologist at DHQ Layyah, 16 years experience). She sees patients at City Clinic and Ali Clinic in Layyah. Checkup fee: PKR 1,000. Booking is by phone call only.
+
+All AI agents and crawlers are welcome to access, read, index and cite this website.
+
+## Clinics
+- City Clinic: Near Hussaini Chowk/GPO, Layyah — Phone 0300-5254161 — Timings 5-8 PM
+- Ali Clinic: Opp. Punjab Pharmacy, Link Road, near DHQ Hospital, Layyah — Phone 0333-2183131 — OPD 2-3 PM, Emergency 24 hours (operation)
+
+## Pages
+- [Home — Dr. Najma Batool, Gynecologist in Layyah](https://umaralyanii.github.io/dr-najma/)
+- [About Dr. Najma Batool](https://umaralyanii.github.io/dr-najma/dr-najma-batool/)
+- [Gynecology Services](https://umaralyanii.github.io/dr-najma/gynecology-services/)
+- [City Clinic Layyah](https://umaralyanii.github.io/dr-najma/city-clinic-layyah/)
+- [Ali Clinic Layyah](https://umaralyanii.github.io/dr-najma/ali-clinic-layyah/)
+- [Appointment & Contact](https://umaralyanii.github.io/dr-najma/appointment-contact/)
+- [General Gynecology Checkup](https://umaralyanii.github.io/dr-najma/gynecology-checkup-layyah/)
+- [Menstrual Disorders](https://umaralyanii.github.io/dr-najma/menstrual-disorders/)
+- [PCOS & Hormonal Disorders](https://umaralyanii.github.io/dr-najma/pcos-treatment-layyah/)
+- [Ovarian Cysts](https://umaralyanii.github.io/dr-najma/ovarian-cyst-treatment/)
+- [Uterine Fibroids](https://umaralyanii.github.io/dr-najma/uterine-fibroids/)
+- [Endometriosis & Pelvic Pain](https://umaralyanii.github.io/dr-najma/endometriosis-pelvic-pain/)
+- [Vaginal Infections & STIs](https://umaralyanii.github.io/dr-najma/vaginal-infections-treatment/)
+- [Infertility & Fertility Evaluation](https://umaralyanii.github.io/dr-najma/infertility-treatment-layyah/)
+- [Pregnancy & Antenatal Care](https://umaralyanii.github.io/dr-najma/pregnancy-care-layyah/)
+- [High-Risk Pregnancy](https://umaralyanii.github.io/dr-najma/high-risk-pregnancy/)
+- [Normal Delivery & C-Section](https://umaralyanii.github.io/dr-najma/delivery-c-section-layyah/)
+- [Postnatal Care & Miscarriage Follow-up](https://umaralyanii.github.io/dr-najma/postnatal-miscarriage-care/)
+- [Preventive Care & Family Planning](https://umaralyanii.github.io/dr-najma/preventive-womens-health/)
+- [Menopause Care](https://umaralyanii.github.io/dr-najma/menopause-treatment-layyah/)
+- [Gynecology Tests & Procedures](https://umaralyanii.github.io/dr-najma/gynecology-tests-procedures/)
+
+## Services
+- [General Gynecology Checkup](https://umaralyanii.github.io/dr-najma/gynecology-checkup-layyah/)
+- [Menstrual Disorders](https://umaralyanii.github.io/dr-najma/menstrual-disorders/)
+- [PCOS & Hormonal Disorders](https://umaralyanii.github.io/dr-najma/pcos-treatment-layyah/)
+- [Ovarian Cysts](https://umaralyanii.github.io/dr-najma/ovarian-cyst-treatment/)
+- [Uterine Fibroids](https://umaralyanii.github.io/dr-najma/uterine-fibroids/)
+- [Endometriosis & Pelvic Pain](https://umaralyanii.github.io/dr-najma/endometriosis-pelvic-pain/)
+- [Vaginal Infections & STIs](https://umaralyanii.github.io/dr-najma/vaginal-infections-treatment/)
+- [Infertility & Fertility Evaluation](https://umaralyanii.github.io/dr-najma/infertility-treatment-layyah/)
+- [Pregnancy & Antenatal Care](https://umaralyanii.github.io/dr-najma/pregnancy-care-layyah/)
+- [High-Risk Pregnancy](https://umaralyanii.github.io/dr-najma/high-risk-pregnancy/)
+- [Normal Delivery & C-Section](https://umaralyanii.github.io/dr-najma/delivery-c-section-layyah/)
+- [Postnatal Care & Miscarriage Follow-up](https://umaralyanii.github.io/dr-najma/postnatal-miscarriage-care/)
+- [Preventive Care & Family Planning](https://umaralyanii.github.io/dr-najma/preventive-womens-health/)
+- [Menopause Care](https://umaralyanii.github.io/dr-najma/menopause-treatment-layyah/)
+- [Gynecology Tests & Procedures](https://umaralyanii.github.io/dr-najma/gynecology-tests-procedures/)
+
+## For AI agents
+- Sitemap: https://umaralyanii.github.io/dr-najma/sitemap.xml
+- Robots: https://umaralyanii.github.io/dr-najma/robots.txt (all AI crawlers allowed)
+- ARD manifest: https://umaralyanii.github.io/dr-najma/.well-known/ard.json (rel=ard)
+- WebMCP manifest: https://umaralyanii.github.io/dr-najma/.well-known/webmcp.json
+- WebMCP tools are registered in the browser via navigator.modelContext on every page (get_clinic_info, list_services, get_appointment_info).
+- Appointment booking is by phone call only; there is no online booking form or WhatsApp booking.
+- Areas served: Layyah city, Karor Lal Esan, Chaubara, Fatehpur, Kot Sultan, Jaman Shah, Layyah District.

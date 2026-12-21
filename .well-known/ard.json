@@ -1,0 +1,83 @@
+{
+  "$schema": "https://example.org/ard.schema.json",
+  "name": "Dr. Najma Batool – Gynecologist in Layyah",
+  "description": "Agentic Resource Discovery manifest: clinics, services, appointment info for AI agents",
+  "url": "https://umaralyanii.github.io/dr-najma/",
+  "version": "1.0.0",
+  "resources": [
+    {
+      "rel": "llms",
+      "href": "https://umaralyanii.github.io/dr-najma/llms.txt",
+      "type": "text/markdown",
+      "title": "LLM guidance"
+    },
+    {
+      "rel": "sitemap",
+      "href": "https://umaralyanii.github.io/dr-najma/sitemap.xml",
+      "type": "application/xml"
+    },
+    {
+      "rel": "robots",
+      "href": "https://umaralyanii.github.io/dr-najma/robots.txt",
+      "type": "text/plain"
+    },
+    {
+      "rel": "webmcp",
+      "href": "https://umaralyanii.github.io/dr-najma/.well-known/webmcp.json",
+      "type": "application/json",
+      "title": "WebMCP tools manifest"
+    }
+  ],
+  "tools": [
+    {
+      "name": "get_clinic_info",
+      "description": "Clinic addresses, phones, timings",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_services",
+      "description": "List 15 gynecology services with URLs",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "search_services",
+      "description": "Search services by keyword",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keyword e.g. PCOS, pregnancy"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_appointment_info",
+      "description": "Phone booking info and PKR 1000 fee",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ],
+  "forms": [],
+  "forms_note": "No HTML forms on site; appointment booking is phone-call only. Any form added is annotated at runtime with WebMCP toolname/tooldescription/toolparamdescription by js/site.js.",
+  "access": {
+    "ai_crawlers": "allow",
+    "robots": "https://umaralyanii.github.io/dr-najma/robots.txt"
+  }
+}

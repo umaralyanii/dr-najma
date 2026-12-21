@@ -1,0 +1,52 @@
+{
+  "name": "Dr. Najma Batool – Gynecologist in Layyah",
+  "description": "WebMCP tools for Dr Najma Batool clinics in Layyah",
+  "url": "https://umaralyanii.github.io/dr-najma/",
+  "tools": [
+    {
+      "name": "get_clinic_info",
+      "description": "Clinic addresses, phones, timings",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "list_services",
+      "description": "List 15 gynecology services with URLs",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "search_services",
+      "description": "Search services by keyword",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "description": "Keyword e.g. PCOS, pregnancy"
+          }
+        },
+        "required": [
+          "query"
+        ],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "get_appointment_info",
+      "description": "Phone booking info and PKR 1000 fee",
+      "inputSchema": {
+        "type": "object",
+        "properties": {},
+        "additionalProperties": false
+      }
+    }
+  ],
+  "ard": "https://umaralyanii.github.io/dr-najma/.well-known/ard.json"
+}
