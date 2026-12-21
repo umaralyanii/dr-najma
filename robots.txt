@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
-Sitemap: https://www.drnajmabatool.example/sitemap.xml
+
+Sitemap: https://umaralyanii.github.io/dr-najma/sitemap.xml
