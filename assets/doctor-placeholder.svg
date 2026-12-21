@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 880"><rect width="800" height="880" fill="#eaf5f4"/>
-<circle cx="400" cy="300" r="190" fill="#f7e3e9"/><circle cx="400" cy="300" r="150" fill="#fff"/>
-<circle cx="400" cy="255" r="72" fill="#0d5c63" opacity=".88"/>
-<path d="M255 520c18-92 78-138 145-138s127 46 145 138v70H255z" fill="#c65d7b" opacity=".92"/>
-<path d="M400 430l-34 58h68z" fill="#fff"/><rect x="392" y="500" width="16" height="52" rx="8" fill="#fff"/><rect x="374" y="518" width="52" height="16" rx="8" fill="#fff"/>
-<text x="400" y="700" text-anchor="middle" font-family="Georgia,serif" font-size="54" fill="#083f45">Dr Najma Batool</text>
-<text x="400" y="752" text-anchor="middle" font-family="Arial" font-size="30" fill="#c65d7b" font-weight="bold">FCPS · MBBS</text>
-<text x="400" y="812" text-anchor="middle" font-family="Arial" font-size="24" fill="#5c6f78">[ Doctor photo to be added ]</text></svg>
